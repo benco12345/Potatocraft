@@ -1,0 +1,10 @@
+/shop
+/essentials:economy give Hello 1000
+/currencyset essentials
+/ah
+/hide plugin_command Disabled
+/hide needsversion_command Disabled
+/needsversion
+/?
+/needs:needshelp
+/needs:needs
